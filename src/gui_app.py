@@ -64,7 +64,7 @@
 #         mp_hands = mp.solutions.hands
 #         self.mp_drawing = mp.solutions.drawing_utils
 #         self.mp_hands = mp_hands
-#         self.hands = mp_hands.Hands(max_num_hands=1,
+#         self.hands = mp_hands.Hands(mayrr dekho maine x_num_hands=1,
 #                                       min_detection_confidence=0.7,
 #                                       min_tracking_confidence=0.7)
 
