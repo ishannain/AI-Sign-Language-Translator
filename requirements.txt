@@ -1,0 +1,12 @@
+opencv-python
+mediapipe
+numpy
+pandas
+matplotlib
+
+# The following will be added as the project grows:
+# scikit-learn      -> classical ML models (SVM, RandomForest) for gesture classification
+# tensorflow / keras or torch -> deep learning model training (LSTM/CNN for sign sequences)
+# seaborn           -> nicer training/evaluation plots
+# tqdm              -> progress bars during data collection & training
+# jupyter           -> to run notebooks/ locally

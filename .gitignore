@@ -1,0 +1,49 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ===== Virtual Environment =====
+venv/
+env/
+ENV/
+.venv/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Dataset (usually too large / private for git) =====
+dataset/raw/*
+dataset/processed/*
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+
+# ===== Trained models (large binary files) =====
+trained_models/*
+!trained_models/.gitkeep
+
+# ===== Outputs / logs =====
+outputs/predictions/*
+outputs/logs/*
+outputs/visualizations/*
+!outputs/predictions/.gitkeep
+!outputs/logs/.gitkeep
+!outputs/visualizations/.gitkeep
+
+# ===== OS / Editor junk =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ===== Environment variables / secrets =====
+.env
+
+# ===== Misc =====
+*.log
+*.tmp
+venv/
+__pycache__/
+*.pyc
